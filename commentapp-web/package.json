@@ -1,0 +1,9 @@
+{
+  "name": "commentapp-web",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "react-native-vector-icons": "^10.3.0",
+    "react-native-web": "^0.21.1"
+  }
+}
