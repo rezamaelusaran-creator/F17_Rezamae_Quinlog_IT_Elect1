@@ -1,7 +1,11 @@
+import MessengerApp from "./MessengerApp";
 import CommentApp from "./CommentApp";
 export default function App() {
   return (
+    <div>
     <CommentApp/>
+    <MessengerApp/>
+</div>
   );
 }
 
